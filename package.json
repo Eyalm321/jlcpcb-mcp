@@ -47,7 +47,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "better-sqlite3": "^13.0.3",
+    "better-sqlite3": "^13.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -55,7 +55,7 @@
     "@types/node": "^22.20.5",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
   "overrides": {
     "vite": "8.3.8"
