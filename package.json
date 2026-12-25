@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
